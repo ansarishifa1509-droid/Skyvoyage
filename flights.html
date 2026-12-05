@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flights page</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+  <nav class="navbar">
+    <div class="logo">
+      <span>✈️ SkyVoyage</span>
+    </div>
+
+    <div class="pages">
+      <a href="index.html" >Home</a>
+      <a href="flights.html">Flights</a>
+      <a href="booking.html">Booking</a>
+      <a href="about.html">About Us</a>
+      <a href="contact.html">Contact Us</a>
+    </div>
+
+    <button class="signup-btn">Sign up</button>
+  </nav>
+
+<!-- Main -->
+  <main class="container">
+    <img src="images/image_43960687.jpg" alt="airoplain img">
+
+    <div class="text">
+      <h1 style="color: #12365B;">Flight Results</span></h1>
+      <p>Find the best flights for your Journey</p>
+      <button class="btn">Explore Now </button>
+    </div>
+  </main>
+
+  <section class="containar">
+<!-- Sidebar -->
+    <aside class="sidebar">
+      <h3>Filter By Price</h3>
+      <label><input type="checkbox"> Under ₹10,000</label>
+      <label><input type="checkbox"> ₹10,000 - ₹20,000</label>
+      <label><input type="checkbox"> ₹20,000 - ₹30,000</label>
+      <label><input type="checkbox"> Above ₹30,000</label>
+
+      <h3>Airlines</h3>
+      <label><input type="checkbox"> IndiGo</label>
+      <label><input type="checkbox"> Air India</label>
+      <label><input type="checkbox"> Vistara</label>
+      <label><input type="checkbox"> SpiceJet</label>
+
+      <h3>Stops</h3>
+      <label><input type="checkbox"> Direct</label>
+      <label><input type="checkbox"> 1 Stop</label>
+      <label><input type="checkbox"> 2+ Stops</label>
+    </aside>
+
+<!-- Flight List -->
+    <section class="flight-list">
+      <div class="flight-card">
+
+        <div class="airline indigo">✈<br>IndiGo</div>
+
+        <div class="time">
+          <h3>08:00</h3>
+          <p>BOM</p>
+        </div>
+
+        <span class="arrow">→</span>
+
+        <div class="time">
+          <h3>11:30</h3>
+          <p>DXB</p>
+        </div>
+
+        <div class="duration">
+          <h3>3h 30m</h3>
+          <p>Direct</p>
+        </div>
+
+        <div class="price">
+          <h2>₹12,999</h2>
+          <button>Select →</button>
+        </div>
+      </div>
+
+<!-- 2 flight-card -->
+      <div class="flight-card">
+        <div class="airline airindia">✈<br>AIR INDIA</div>
+
+        <div class="time">
+          <h3>10:20</h3>
+          <p>BOM</p>
+        </div>
+
+        <span class="arrow">→</span>
+
+        <div class="time">
+          <h3>13:50</h3>
+          <p>DXB</p>
+        </div>
+
+        <div class="duration">
+          <h3>3h 30m</h3>
+          <p>Direct</p>
+        </div>
+
+        <div class="price">
+          <h2>₹14,499</h2>
+          <button>Select →</button>
+        </div>
+      </div>
+
+<!-- 3 flight-card -->
+      <div class="flight-card">
+
+        <div class="airline vistara">✿<br>VISTARA</div>
+
+        <div class="time">
+          <h3>14:15</h3>
+          <p>BOM</p>
+        </div>
+
+        <span class="arrow">→</span>
+
+        <div class="time">
+          <h3>17:45</h3>
+          <p>DXB</p>
+        </div>
+
+        <div class="duration">
+          <h3>3h 30m</h3>
+          <p>Direct</p>
+        </div>
+
+        <div class="price">
+          <h2>₹16,999</h2>
+          <button>Select →</button>
+        </div>
+      </div>
+
+<!-- 4 flight-card -->
+      <div class="flight-card">
+        <div class="airline spicejet">✈<br>SpiceJet</div>
+
+        <div class="time">
+          <h3>18:30</h3>
+          <p>BOM</p>
+        </div>
+
+        <span class="arrow">→</span>
+
+        <div class="time">
+          <h3>21:55</h3>
+          <p>DXB</p>
+        </div>
+
+        <div class="duration">
+          <h3>3h 25m</h3>
+          <p>Direct</p>
+        </div>
+
+        <div class="price">
+          <h2>₹15,499</h2>
+          <button>Select →</button>
+        </div>
+
+      </section>
+    </section>
+
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="footer-container">
+    <!-- logo -->
+    <div>
+      <div class="logu">
+        <i class="fa-solid fa-plane"></i>
+        SkyVoyage
+      </div>
+
+      <p>Your Journey Begins Here.</p>
+    </div>
+
+<!-- quick links -->
+    <div>
+      <h3>Quick Links</h3>
+
+      <a href="index.html">Home</a>
+      <a href="flights.html">Flights</a>
+      <a href="booking.html">booking</a>
+      <a href="about.html">about</a>
+      <a href="contact.html">contact</a>
+
+    </div>
+<!-- Contact -->
+    <div class="contact">
+      <h3>Contact Us</h3>
+      <p><i class="fa-solid fa-phone"></i> +91 98765 43210</p>
+      <p><i class="fa-solid fa-envelope"></i> help@skyvoyage.com</p>
+      <p><i class="fa-solid fa-location-dot"></i> Mumbai, India</p>
+    </div>
+
+<!-- follow us-->
+
+    <div>
+      <h3>Follow Us</h3>
+      <div class="social-icons">
+        <a href><i class="fa-brands fa-instagram"></i></a>
+        <a href><i class="fa-brands fa-facebook-f"></i></a>
+        <a href><i class="fa-brands fa-youtube"></i></a>
+        <a href><i class="fa-brands fa-linkedin-in"></i></a>
+      </div>
+    </div>
+
+</div>
+
+<!-- copyright-->
+
+  <div class="copyright">
+    <p>© 2026 SkyVoyage. All rights reserved.</p>
+  </div>
+
+</footer>
+
+</body>
+</html>
